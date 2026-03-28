@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Formulario</title>
+  <style>
+    body { font-family: Arial; padding: 20px; }
+    input, textarea { display: block; margin-bottom: 10px; width: 300px; }
+    .error { color: red; }
+  </style>
+</head>
+<body>
+<h2>Formulario de contacto</h2>
+<form id="formulario">
+  <input type="text" id="nombre" value="Christian Bustos">
+  <input type="email" id="correo" value="Christian.bustosl@correoaiep.cl">
+  <textarea id="mensaje">Hola, este es un mensaje de prueba</textarea>
+  <button type="submit">Enviar</button>
+</form>
+<p id="resultado"></p>
+<script src="script.js"></script>
+</body>
+</html>
